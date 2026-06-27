@@ -1,0 +1,29 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Frontend Dependencies & Build Output
+task-management-frontend/node_modules/
+task-management-frontend/dist/
+task-management-frontend/.svelte-kit/
+task-management-frontend/build/
+task-management-frontend/.env*
+
+# Backend Target & Compile Files
+task-management-backend/target/
+task-management-backend/.mvn/
+task-management-backend/bin/
+task-management-backend/.settings/
+task-management-backend/.classpath
+task-management-backend/.project
+task-management-backend/.factorypath
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.gemini/
